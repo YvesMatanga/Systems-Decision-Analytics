@@ -95,9 +95,15 @@ Open the repository in MATLAB, navigate to the relevant research directory, revi
 
 ## Related Research
 
-- Matanga, Y., Owolawi, P., Du, C., & van Wyk, E. (2024). Niching global optimisation: Systematic literature review. *Algorithms*, 17(10), 448.
+The methodologies and computational experiments presented in this repository are associated with the following research publications on global optimisation, advanced niching algorithms, optimal control and system identification.
 
+- Matanga, Y., Owolawi, P., Du, C., & van Wyk, E. (2024). Niching global optimisation: Systematic literature review. *Algorithms*, 17(10), 448.
+- Matanga, Y., Sun, Y., & Wang, Z. (2023). Nonlinear optimal control using sequential niching differential evolution and parallel workers. *Journal of Advances in Information Technology*, 14(2), 257–263.
+- Sun, Y., Wang, Z., & Matanga, Y. (2023). Nonlinear system identification using a semi concurrent sequential niching framework. *Proceedings of the 2023 7th International Conference on Computer Science*. ACM.
+- Matanga, Y., Sun, Y., & Wang, Z. (2022). Globally convergent fractional order PID tuning for AVR systems using sequentially niching metaheuristics. *2022 7th International Conference on Robotics and Automation*. IEEE.
 - Matanga, Y., Sun, Y., & Wang, Z. (2021). Hybrid PSO-alphaBB global optimisation for C2 box-constrained multimodal NLPs. *IEEE Access*.
+
+For additional publications and research contributions, please visit the author's [Google Scholar profile](https://scholar.google.com/citations?user=J-QSVikAAAAJ&hl=en&oi=ao).
 
 ## Related Repository
 
